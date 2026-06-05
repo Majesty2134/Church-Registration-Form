@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workers Registration - RCCG ON EAGLES WINGS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="reg-wrap">
+    <div class="reg-header">
+      <div class="header-top">
+          <img src="Images/oew_logo (2).png" alt="RCCG ON EAGLES WINGS Logo" class="church-logo">
+      </div>
+    <div class="header-content">
+      <h1 class="header-subtitle">Workers Registration Form</h1>
+      <p class="header-title">Fill in your details to join the workers' registry</p>
+     </div>
+</div>
+    <form class="reg-body">
+      <div class="section-label">Personal information</div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="fname">First name</label>
+          <input type="text" id="fname" placeholder="e.g. Chukwuemeka">
+        </div>
+        <div class="form-group">
+          <label for="lname">Last name</label>
+          <input type="text" id="lname" placeholder="e.g. Okonkwo">
+        </div>
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <select id="gender">
+            <option value="" disabled selected>Select gender</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="dob">Date of birth</label>
+          <input type="date" id="dob">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" placeholder="e.g. 08012345678">
+        </div>
+        <div class="form-group">
+          <label for="title">Title</label>
+          <select id="title">
+            <option value="" disabled selected>Select title</option>
+            <option>Pastor</option>
+            <option>Deacon</option>
+            <option>Deaconess</option>
+            <option>Elder</option>
+            <option>Brother</option>
+            <option>Sister</option>
+            <option>Usher</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="section-label">Church information</div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="dept">Department</label>
+          <select id="dept">
+            <option value="" disabled selected>Select department</option>
+            <option>Choir</option>
+            <option>Ushering</option>
+            <option>Media & Sound</option>
+            <option>Children's Ministry</option>
+            <option>Protocol</option>
+            <option>Prayer Team</option>
+            <option>Men's Fellowship</option>
+            <option>Women's Fellowship</option>
+            <option>Youth</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="joined">Date of joining</label>
+          <input type="date" id="joined">
+        </div>
+      </div>
+
+      <div class="section-label">Location</div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="location">City / Area</label>
+          <input type="text" id="location" placeholder="e.g. Lagos Island">
+        </div>
+        <div class="form-group">
+          <label for="state">State</label>
+          <select id="state">
+            <option value="" disabled selected>Select state</option>
+            <option>Lagos</option>
+            <option>Abuja</option>
+            <option>Rivers</option>
+            <option>Ogun</option>
+            <option>Oyo</option>
+            <option>Anambra</option>
+            <option>Enugu</option>
+            <option>Kano</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label for="address">House address</label>
+          <textarea id="address" placeholder="e.g. 12 Church Street, Yaba, Lagos"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        <i class="ti ti-circle-check" aria-hidden="true"></i>
+        Submit registration
+      </button>
+      <footer>
+                <i class="ti ti-map-pin"></i>
+                <span class="footer-location">136/138 Council Ikotun Road ,by Freedom Gate Bus Stop, Subol, Ikotun, Lagos,  Nigeria</span>
+                <div class="socials"> 
+                <h4>follow us on :</h4>
+                <SPAN> <i class="fab fa-instagram"></i></SPAN><SPAN> <a href="https://www.instagram.com/rccg_oew/" target="_blank">RCCG_OEW </SPAN>
+                <SPAN><i class="fab fa-facebook"></i></SPAN><SPAN> <a href="https://www.facebook.com/rccgoneagleswings/#" target="_blank">RCCG ON EAGLES WINGS</a></SPAN>
+                  </div>
+              </footer>
+    </form>       
+  </div> 
+</body>
+</html>
