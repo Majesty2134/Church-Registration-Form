@@ -113,7 +113,17 @@
           <textarea id="address" placeholder="e.g. 12 Church Street, Yaba, Lagos"></textarea>
         </div>
       </div>
+      <!-- Success Modal -->
+<div id="success-modal" class="modal-overlay">
+  <div class="modal-box">
+    <div class="modal-icon">✓</div>
+    <h2 class="modal-title">Submitted!</h2>
+    <p class="modal-message" id="modal-message">Your details have been recorded successfully.</p>
+    <button class="modal-btn" id="modal-close">Done</button>
+  </div>
+</div>
 
+<div id="form-error" class="form-error" style="display:none;"></div>
       <button type="submit" class="submit-btn">
         <i class="ti ti-circle-check" aria-hidden="true"></i>
         Submit registration
@@ -129,5 +139,6 @@
               </footer>
     </form>       
   </div> 
+  <script type="module" src="registration.js"></script>
 </body>
 </html>
