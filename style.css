@@ -271,8 +271,21 @@ footer {
 .footer-location{
   font-size: 14px;
 }
+ .brand-name,.EST{
+  color: rgb(5, 5, 5);
+  font-size: 0.2em;
+   position: relative;
+  top: 20px;
+   left: 40%;
+   
+  }
 @media (max-width: 600px) {
   .form-grid { 
     grid-template-columns: 1fr; 
+  }
+  .brand-name,.EST{
+    font-size: 0.75em; 
+    font-weight: 100;
+    left: 30%;
   }
 }

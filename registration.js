@@ -26,6 +26,7 @@ form.addEventListener("submit", async (e) => {
     gender:      document.getElementById("gender").value,
     dateOfBirth: document.getElementById("dob").value,
     phone:       document.getElementById("phone").value.trim(),
+    email:       document.getElementById("email").value.trim(),
     title:       document.getElementById("title").value,
     department:  document.getElementById("dept").value,
     dateJoined:  document.getElementById("joined").value,
@@ -38,7 +39,7 @@ form.addEventListener("submit", async (e) => {
  
   // ✅ ONLY THIS BLOCK CHANGES — replace the old alert() validation with this:
   const errorEl = document.getElementById("form-error");
-  if (!data.firstName || !data.lastName || !data.phone || !data.department) {
+  if (!data.firstName || !data.lastName || !data.phone || !data.department || !data.email) {
     errorEl.textContent = "Kindly fill in all the information before submitting.";
     errorEl.style.display = "block";
     return;
